@@ -1,0 +1,936 @@
+/* ---------------------------------------------------
+   GLOBAL STYLES
+-----------------------------------------------------*/
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  color: #222;
+  font-family: "Poppins", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------------------------------------------------
+   NAVBAR
+-----------------------------------------------------*/
+.navbar {
+  display: flex;
+  gap: 30px;
+  padding: 18px 50px;
+  background: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+}
+
+.navbar a {
+  color: #333;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #2b78ff;
+}
+
+/* ---------------------------------------------------
+   HERO SECTION + BACKGROUND BLOBS
+-----------------------------------------------------*/
+.hero {
+  min-height: 100vh;
+  padding-top: 130px;
+  display: flex;
+  justify-content: center;
+  padding-left: 60px;
+  padding-right: 60px;
+  background: linear-gradient(to right, #e6f0ff, #ffffff);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 800;
+  color: #1f1f1f;
+}
+
+.hero-text {
+  margin-top: 12px;
+  font-size: 20px;
+  color: #444;
+}
+
+/* Background Blobs */
+.blob {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(50px);
+  opacity: 0.55;
+  z-index: 1;
+  animation: floatBlob 18s infinite alternate;
+}
+
+.blob1 {
+  width: 330px;
+  height: 330px;
+  background: rgba(104, 162, 255, 0.7);
+  top: -80px;
+  right: -60px;
+}
+
+.blob2 {
+  width: 260px;
+  height: 260px;
+  background: rgba(255, 167, 214, 0.6);
+  bottom: -80px;
+  left: -40px;
+}
+
+@keyframes floatBlob {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(20px, -30px);
+  }
+  100% {
+    transform: translate(-10px, 20px);
+  }
+}
+
+/* ---------------------------------------------------
+   BUTTONS
+-----------------------------------------------------*/
+.btn-main {
+  margin-top: 25px;
+  background-color: #2b78ff;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-main:hover {
+  background-color: #1f5ed6;
+}
+
+/* ---------------------------------------------------
+   HOW IT WORKS SECTION
+-----------------------------------------------------*/
+.how-it-works {
+  margin-top: 60px;
+}
+
+.how-it-works h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.how-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.how-step {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  flex: 1 1 260px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.how-step h3 {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.how-step p {
+  color: #555;
+  font-size: 14px;
+}
+
+.how-number {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  align-items: center;
+  justify-content: center;
+  background: #2b78ff;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ---------------------------------------------------
+   FEATURE CARDS (Why Choose Us)
+-----------------------------------------------------*/
+.feature-container {
+  margin-top: 40px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e1e1e1;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.feature-card p {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #555;
+}
+
+/* ---------------------------------------------------
+   TESTIMONIALS
+-----------------------------------------------------*/
+.testimonials {
+  margin-top: 60px;
+  margin-bottom: 80px;
+}
+
+.testimonials h2 {
+  font-size: 26px;
+  margin-bottom: 16px;
+}
+
+.testimonial-card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 520px;
+}
+
+.testimonial-card p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.testimonial-card span {
+  font-weight: 600;
+  color: #333;
+}
+
+.testimonial-dots {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: #ccc;
+  cursor: pointer;
+}
+
+.active-dot {
+  background: #2b78ff;
+}
+
+/* ---------------------------------------------------
+   LOGIN PAGE
+-----------------------------------------------------*/
+.login-box {
+  width: 350px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 150px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.login-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.login-select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 12px;
+  border: 1px solid #aaa;
+  font-size: 15px;
+  background: #fafafa;
+}
+
+.login-select:focus {
+  outline: none;
+  border-color: #2b78ff;
+  box-shadow: 0 0 5px rgba(43, 120, 255, 0.4);
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2b78ff;
+  color: white;
+  border: none;
+  margin-top: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ---------------------------------------------------
+   DASHBOARD LAYOUT
+-----------------------------------------------------*/
+.dashboard-container {
+  padding-top: 120px;
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7ff;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #ffffff;
+  padding: 30px 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.08);
+  font-weight: 600;
+  position: fixed;
+  top: 70px;
+  bottom: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.sidebar-item {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar-item:hover {
+  background: #e2eaff;
+  color: #2b78ff;
+}
+
+/* MAIN CONTENT */
+.dashboard-content {
+  margin-left: 280px;
+  padding: 30px;
+  width: 100%;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.table-box {
+  margin-top: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: #e8f0ff;
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------
+   AI CHAT ASSISTANT
+-----------------------------------------------------*/
+.ai-chat-button {
+  position: fixed;
+  right: 26px;
+  bottom: 26px;
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  border: none;
+  background: #2b78ff;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  z-index: 20;
+}
+
+.ai-chat-window {
+  position: fixed;
+  right: 26px;
+  bottom: 96px;
+  width: 320px;
+  max-height: 420px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 20;
+}
+
+.ai-chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #2b78ff;
+  color: white;
+  font-weight: 600;
+}
+
+.ai-chat-header button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.ai-chat-messages {
+  padding: 10px;
+  flex: 1;
+  overflow-y: auto;
+  background: #f5f7ff;
+}
+
+.ai-chat-msg {
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.ai-chat-msg.user {
+  background: #2b78ff;
+  color: white;
+  align-self: flex-end;
+}
+
+.ai-chat-msg.bot {
+  background: white;
+  color: #333;
+  border: 1px solid #e0e0e0;
+}
+
+.ai-chat-input {
+  display: flex;
+  border-top: 1px solid #e0e0e0;
+}
+
+.ai-chat-input input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.ai-chat-input input:focus {
+  outline: none;
+}
+
+.ai-chat-input button {
+  border: none;
+  background: #2b78ff;
+  color: white;
+  padding: 10px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.error-text {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+  margin-bottom: -5px;
+  padding-left: 2px;
+}
+/* AUTH PAGE LAYOUT (login + signup) */
+.auth-page {
+  padding-top: 120px;
+  padding-bottom: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.auth-inner {
+  display: flex;
+  gap: 40px;
+  max-width: 900px;
+  width: 100%;
+  align-items: stretch;
+}
+
+/* Left illustration panel */
+.login-illustration {
+  flex: 1;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #2b78ff, #6a5cff);
+  color: white;
+  padding: 30px 26px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.login-illustration h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.login-illustration p {
+  font-size: 14px;
+  max-width: 320px;
+}
+
+/* Simple abstract shapes to feel like an illustration */
+.illustration-shapes {
+  margin-top: 20px;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.illustration-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.illustration-bar {
+  width: 26px;
+  height: 80px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.illustration-bar.small {
+  height: 50px;
+}
+
+/* Make the login card fit in this layout */
+.auth-page .login-box {
+  margin-top: 0;
+  width: 380px;
+}
+
+/* PASSWORD TOGGLE */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper .login-select {
+  padding-right: 70px;
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: #2b78ff;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* PASSWORD STRENGTH */
+.strength-wrapper {
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+.strength-text {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.strength-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #e0e0e0;
+  overflow: hidden;
+}
+
+.strength-fill {
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+.strength-weak {
+  background: #ff4d4f;
+}
+
+.strength-medium {
+  background: #faad14;
+}
+
+.strength-strong {
+  background: #52c41a;
+}
+
+/* RESPONSIVE: stack illustration & form on small screens */
+@media (max-width: 900px) {
+  .auth-inner {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 16px;
+  }
+
+  .login-illustration {
+    width: 100%;
+    order: -1;
+  }
+
+  .auth-page .login-box {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+/* Fix password input width so it matches other fields */
+.password-wrapper {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+}
+
+.password-wrapper .login-select {
+  width: 100% !important;
+  box-sizing: border-box;
+  padding-right: 60px !important; /* space for "Show" */
+}
+
+.toggle-password {
+  right: 16px; /* keeps toggle inside box */
+}
+/* ------------------------- AI FUTURISTIC PANEL ------------------------- */
+
+.ai-panel {
+  flex: 1;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #3a7bff, #7645ff);
+  color: white;
+  padding: 40px 32px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 460px;
+}
+
+.ai-content {
+  position: relative;
+  z-index: 10;
+}
+
+.ai-content h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ai-content p {
+  max-width: 330px;
+  line-height: 1.5;
+  opacity: 0.95;
+}
+
+/* AI ICON + Glow */
+.ai-icon-container {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  margin-bottom: 26px;
+}
+
+.ai-icon {
+  width: 70px;
+  height: 70px;
+  z-index: 2;
+  position: relative;
+}
+
+.ai-glow {
+  position: absolute;
+  top: 0; left: 0;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  filter: blur(25px);
+  animation: aiPulse 2.5s infinite ease-in-out;
+}
+
+@keyframes aiPulse {
+  0% { transform: scale(1); opacity: 0.4; }
+  50% { transform: scale(1.25); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 0.4; }
+}
+
+/* Futuristic Waves */
+.ai-waves {
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.wave {
+  position: absolute;
+  width: 200%;
+  height: 90px;
+  left: -50%;
+  opacity: 0.25;
+  border-radius: 50%;
+}
+
+.wave1 {
+  bottom: -10px;
+  background: white;
+  animation: waveMove 6s infinite linear;
+}
+
+.wave2 {
+  bottom: -25px;
+  background: rgba(255, 255, 255, 0.7);
+  animation: waveMove 8s infinite linear reverse;
+}
+
+.wave3 {
+  bottom: -40px;
+  background: rgba(255, 255, 255, 0.45);
+  animation: waveMove 10s infinite linear;
+}
+
+@keyframes waveMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(50%); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .ai-panel {
+    min-height: 280px;
+    padding: 26px 22px;
+  }
+
+  .ai-content h2 {
+    font-size: 22px;
+  }
+}
+/* ---- sidebar active state ---- */
+.sidebar-item.active {
+  background: #2b78ff;
+  color: #ffffff;
+}
+
+/* ---- main header ---- */
+.admin-main-header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.admin-main-header p {
+  margin-top: 4px;
+  color: #555;
+}
+
+/* ---- KPI cards ---- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.kpi-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.kpi-card h3 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.kpi-trend {
+  font-size: 13px;
+  color: #888;
+}
+
+.kpi-trend.up {
+  color: #43a047;
+}
+
+/* ---- charts grid ---- */
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.chart-card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* ---- AI insights ---- */
+.ai-insights-card {
+  background: linear-gradient(135deg, #2b78ff, #6a5cff);
+  color: white;
+  padding: 18px 18px 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.ai-insights-card h3 {
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+.ai-insights-card p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.ai-insights-card ul {
+  padding-left: 18px;
+  margin: 0;
+  font-size: 13px;
+}
+
+.ai-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.16);
+  font-size: 12px;
+  letter-spacing: 0.03em;
+}
+
+/* manage careers header */
+.manage-careers-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+/* status badges */
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.status-pill.pending {
+  background: #fff7e6;
+  color: #d48806;
+}
+
+.status-pill.approved {
+  background: #f6ffed;
+  color: #52c41a;
+}
+
+/* responsive tweaks */
+@media (max-width: 900px) {
+  .dashboard-content {
+    margin-left: 0;
+    margin-top: 90px;
+  }
+
+  .sidebar {
+    position: fixed;
+    width: 200px;
+    left: 0;
+    top: 70px;
+    bottom: auto;
+  }
+}
+
